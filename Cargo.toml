@@ -9,7 +9,7 @@ license = "MIT"
 authors = ["Raphaël C."]
 
 [workspace.dependencies]
-git2 = "0.21"
+git2 = "0.22"
 anyhow = "1"
 thiserror = "2"
 
